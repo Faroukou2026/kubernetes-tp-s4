@@ -1,0 +1,8 @@
+kubernetes_namespace_v1.demo: Creating...
+kubernetes_namespace_v1.demo: Creation complete after 0s [id=iac-demo]
+
+Apply complete! Resources: 1 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+namespace_created = "iac-demo"

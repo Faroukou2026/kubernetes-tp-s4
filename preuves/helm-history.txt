@@ -1,0 +1,4 @@
+REVISION	UPDATED                 	STATUS    	CHART            	APP VERSION	DESCRIPTION     
+1       	Mon Dec 28 17:27:10 2026	superseded	nginx-chart-0.1.0	1.25-alpine	Install complete
+2       	Mon Dec 28 17:27:13 2026	superseded	nginx-chart-0.1.0	1.25-alpine	Upgrade complete
+3       	Mon Dec 28 17:27:26 2026	deployed  	nginx-chart-0.1.0	1.25-alpine	Rollback to 1   

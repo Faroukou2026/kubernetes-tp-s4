@@ -1,2 +1,2 @@
-NAME           STATUS   AGE   LABELS
-terraform-s4   Active   1s    kubernetes.io/metadata.name=terraform-s4,managed_by=terraform,semaine=4
+NAME       STATUS   AGE   LABELS
+iac-demo   Active   0s    formation=devops,kubernetes.io/metadata.name=iac-demo,managed-by=terraform

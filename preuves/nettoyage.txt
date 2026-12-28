@@ -1,0 +1,8 @@
+release "s4-nginx" uninstalled
+service "nginx-service" deleted from devops-s4 namespace
+deployment.apps "nginx-deployment" deleted from devops-s4 namespace
+namespace "devops-s4" deleted
+Error from server (NotFound): namespaces "devops-s4" not found
+* Stopping node "minikube"  ...
+* Powering off "minikube" via SSH ...
+* 1 node stopped.

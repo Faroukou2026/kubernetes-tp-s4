@@ -12,12 +12,21 @@ provider "kubernetes" {
   config_context = "minikube"
 }
 
-resource "kubernetes_namespace" "tp_s4" {
+variable "namespace_name" {
+  type    = string
+  default = "iac-demo"
+}
+
+resource "kubernetes_namespace_v1" "demo" {
   metadata {
-    name = "terraform-s4"
+    name = var.namespace_name
     labels = {
-      managed_by = "terraform"
-      semaine    = "4"
+      managed-by = "terraform"
+      formation  = "devops"
     }
   }
+}
+
+output "namespace_created" {
+  value = kubernetes_namespace_v1.demo.metadata[0].name
 }

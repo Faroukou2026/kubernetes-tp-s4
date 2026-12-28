@@ -1,0 +1,36 @@
+kubernetes_namespace_v1.demo: Refreshing state... [id=iac-demo]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # kubernetes_namespace_v1.demo will be destroyed
+  - resource "kubernetes_namespace_v1" "demo" {
+      - id                               = "iac-demo" -> null
+      - wait_for_default_service_account = false -> null
+
+      - metadata {
+          - annotations      = {} -> null
+          - generation       = 0 -> null
+          - labels           = {
+              - "formation"  = "devops"
+              - "managed-by" = "terraform"
+            } -> null
+          - name             = "iac-demo" -> null
+          - resource_version = "13326" -> null
+          - uid              = "8d7d97db-dc3d-49f9-a818-f4ed137af1a0" -> null
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+Plan: 0 to add, 0 to change, 1 to destroy.
+
+Changes to Outputs:
+  - namespace_created = "iac-demo" -> null
+
+─────────────────────────────────────────────────────────────────────────────
+
+Note: You didn't use the -out option to save this plan, so Terraform can't
+guarantee to take exactly these actions if you run "terraform apply" now.

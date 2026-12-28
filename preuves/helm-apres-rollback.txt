@@ -1,0 +1,2 @@
+NAME             READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES              SELECTOR
+s4-nginx-nginx   2/2     2            2           18s   nginx        nginx:1.25-alpine   app=s4-nginx-nginx
