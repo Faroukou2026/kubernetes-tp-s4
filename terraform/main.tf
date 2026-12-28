@@ -1,0 +1,23 @@
+terraform {
+  required_providers {
+    kubernetes = {
+      source  = "hashicorp/kubernetes"
+      version = "~> 2.30"
+    }
+  }
+}
+
+provider "kubernetes" {
+  config_path    = "~/.kube/config"
+  config_context = "minikube"
+}
+
+resource "kubernetes_namespace" "tp_s4" {
+  metadata {
+    name = "terraform-s4"
+    labels = {
+      managed_by = "terraform"
+      semaine    = "4"
+    }
+  }
+}

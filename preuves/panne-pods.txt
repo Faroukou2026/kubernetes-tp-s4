@@ -1,0 +1,4 @@
+NAME                                READY   STATUS         RESTARTS   AGE
+nginx-deployment-646f6db99c-jf49g   1/1     Running        0          9m54s
+nginx-deployment-864c7654d9-5g6fm   0/1     ErrImagePull   0          30s
+nginx-deployment-864c7654d9-p5vq9   0/1     ErrImagePull   0          30s

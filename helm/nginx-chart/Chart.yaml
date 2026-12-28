@@ -1,0 +1,6 @@
+apiVersion: v2
+name: nginx-chart
+description: Chart Helm S4 pour Nginx
+type: application
+version: 0.1.0
+appVersion: "1.25-alpine"

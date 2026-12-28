@@ -1,0 +1,64 @@
+Name:             nginx-deployment-864c7654d9-5g6fm
+Namespace:        devops-s4
+Priority:         0
+Service Account:  default
+Node:             minikube/192.168.49.2
+Start Time:       Mon, 28 Dec 2026 14:57:56 +0000
+Labels:           app=nginx
+                  pod-template-hash=864c7654d9
+                  version=v1
+Annotations:      <none>
+Status:           Pending
+IP:               10.244.0.16
+IPs:
+  IP:           10.244.0.16
+Controlled By:  ReplicaSet/nginx-deployment-864c7654d9
+Containers:
+  nginx:
+    Container ID:   
+    Image:          nginx:image-inexistante
+    Image ID:       
+    Port:           80/TCP
+    Host Port:      0/TCP
+    State:          Waiting
+      Reason:       ErrImagePull
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  128Mi
+    Requests:
+      cpu:        100m
+      memory:     64Mi
+    Liveness:     http-get http://:80/ delay=10s timeout=1s period=10s successThreshold=1 failureThreshold=3
+    Readiness:    http-get http://:80/ delay=3s timeout=1s period=5s successThreshold=1 failureThreshold=3
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-6wrjc (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-6wrjc:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                From               Message
+  ----     ------     ----               ----               -------
+  Normal   Scheduled  30s                default-scheduler  Successfully assigned devops-s4/nginx-deployment-864c7654d9-5g6fm to minikube
+  Normal   Pulling    16s (x2 over 30s)  kubelet            spec.containers{nginx}: Pulling image "nginx:image-inexistante"
+  Warning  Failed     16s (x2 over 29s)  kubelet            spec.containers{nginx}: Failed to pull image "nginx:image-inexistante": rpc error: code = NotFound desc = failed to pull and unpack image "docker.io/library/nginx:image-inexistante": failed to resolve reference "docker.io/library/nginx:image-inexistante": docker.io/library/nginx:image-inexistante: not found
+  Warning  Failed     16s (x2 over 29s)  kubelet            spec.containers{nginx}: Error: ErrImagePull
+  Normal   BackOff    2s (x2 over 29s)   kubelet            spec.containers{nginx}: Back-off pulling image "nginx:image-inexistante"
+  Warning  Failed     2s (x2 over 29s)   kubelet            spec.containers{nginx}: Error: ImagePullBackOff

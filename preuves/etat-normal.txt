@@ -1,0 +1,13 @@
+NAME                                    READY   STATUS    RESTARTS   AGE
+pod/nginx-deployment-646f6db99c-jf49g   1/1     Running   0          4m30s
+pod/nginx-deployment-646f6db99c-srwbm   1/1     Running   0          4m24s
+
+NAME                    TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)   AGE
+service/nginx-service   ClusterIP   10.102.84.79   <none>        80/TCP    56m
+
+NAME                               READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/nginx-deployment   2/2     2            2           70m
+
+NAME                                          DESIRED   CURRENT   READY   AGE
+replicaset.apps/nginx-deployment-646f6db99c   2         2         2       70m
+replicaset.apps/nginx-deployment-77864d9cbc   0         0         0       9m16s

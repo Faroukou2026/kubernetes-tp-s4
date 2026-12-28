@@ -1,0 +1,3 @@
+NAME                                CPU(cores)   MEMORY(bytes)   
+nginx-deployment-646f6db99c-jf49g   1m           6Mi             
+nginx-deployment-646f6db99c-n6hx6   1m           5Mi             

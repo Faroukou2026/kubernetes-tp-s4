@@ -1,0 +1,15 @@
+30s         Normal    Scheduled           pod/nginx-deployment-864c7654d9-5g6fm    Successfully assigned devops-s4/nginx-deployment-864c7654d9-5g6fm to minikube
+30s         Normal    SuccessfulDelete    replicaset/nginx-deployment-646f6db99c   Deleted pod: nginx-deployment-646f6db99c-srwbm
+30s         Normal    SuccessfulCreate    replicaset/nginx-deployment-864c7654d9   Created pod: nginx-deployment-864c7654d9-5g6fm
+30s         Normal    SuccessfulCreate    replicaset/nginx-deployment-864c7654d9   Created pod: nginx-deployment-864c7654d9-p5vq9
+30s         Normal    Killing             pod/nginx-deployment-646f6db99c-srwbm    Stopping container nginx
+16s         Warning   Failed              pod/nginx-deployment-864c7654d9-5g6fm    Error: ErrImagePull
+16s         Normal    Pulling             pod/nginx-deployment-864c7654d9-p5vq9    Pulling image "nginx:image-inexistante"
+16s         Warning   Failed              pod/nginx-deployment-864c7654d9-5g6fm    Failed to pull image "nginx:image-inexistante": rpc error: code = NotFound desc = failed to pull and unpack image "docker.io/library/nginx:image-inexistante": failed to resolve reference "docker.io/library/nginx:image-inexistante": docker.io/library/nginx:image-inexistante: not found
+16s         Normal    Pulling             pod/nginx-deployment-864c7654d9-5g6fm    Pulling image "nginx:image-inexistante"
+15s         Warning   Failed              pod/nginx-deployment-864c7654d9-p5vq9    Error: ErrImagePull
+15s         Warning   Failed              pod/nginx-deployment-864c7654d9-p5vq9    Failed to pull image "nginx:image-inexistante": rpc error: code = NotFound desc = failed to pull and unpack image "docker.io/library/nginx:image-inexistante": failed to resolve reference "docker.io/library/nginx:image-inexistante": docker.io/library/nginx:image-inexistante: not found
+2s          Normal    BackOff             pod/nginx-deployment-864c7654d9-5g6fm    Back-off pulling image "nginx:image-inexistante"
+2s          Warning   Failed              pod/nginx-deployment-864c7654d9-p5vq9    Error: ImagePullBackOff
+2s          Normal    BackOff             pod/nginx-deployment-864c7654d9-p5vq9    Back-off pulling image "nginx:image-inexistante"
+2s          Warning   Failed              pod/nginx-deployment-864c7654d9-5g6fm    Error: ImagePullBackOff

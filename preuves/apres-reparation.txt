@@ -1,0 +1,3 @@
+NAME                                READY   STATUS    RESTARTS   AGE
+nginx-deployment-646f6db99c-jf49g   1/1     Running   0          14m
+nginx-deployment-646f6db99c-n6hx6   1/1     Running   0          6s
